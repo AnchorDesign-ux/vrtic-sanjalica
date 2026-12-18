@@ -1,4 +1,4 @@
-SANJALICA — demonstraciona početna stranica
+MALENA PLANETA — demonstraciona početna stranica
 
 Fajlovi:
 - index.html
@@ -9,10 +9,10 @@ Kako pokrenuti:
 1. Sačuvajte sva tri fajla u isti folder.
 2. Otvorite index.html u pregledaču.
 
-Fotografije se za sada učitavaju sa Unsplash URL-ova i zahtevaju internet.
-Tekstovi, kontakt e-mail i pojedini opisi su demonstracioni i moraju se proveriti
-sa Jelenom pre javnog objavljivanja. Fotografije zameniti fotografijama za koje
-vrtić ima odgovarajuću saglasnost za objavljivanje.
+Fotografije se učitavaju sa Unsplash-a i zahtevaju internet vezu.
+Fotografije prostora su ilustrativne i ne prikazuju stvarni objekat Malene Planete.
+Proveriti licence i zadržati atribucije pre javnog objavljivanja.
+Tekstovi i kontakt podaci su demonstracioni i moraju se proveriti pre objave.
 
-Napomena:
-Ovo je statički HTML/CSS/JS prototip, nije povezan sa WordPress-om.
+Napomena: Ovo je statički HTML/CSS/JS prototip. Interni portal za vaspitače
+još nije funkcionalan; za njega je potrebna serverska autentifikacija i baza podataka.
